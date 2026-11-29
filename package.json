@@ -44,5 +44,8 @@
   },
   "devDependencies": {
     "eslint": "^8.10.0"
+  },
+  "overrides": {
+    "re2": "^1.27.2"
   }
 }
